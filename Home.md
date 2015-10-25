@@ -22,8 +22,8 @@ Module:
 - Daten werden aus einem JSON File auf dem Server gelesen
 
 *Warenkorb Modul*
-- Bilder hinzufügen / entfernen
-- Checkout ("Versand" hochauslösender Bilder via Download-Link)
+- Bildergallerien hinzufügen / entfernen
+- Checkout ( führt zu manuellem "Versand" hochauslösender Bilder z.B. via Download-Link)
 
 *User Modul*
 - User erfassen und verwalten
